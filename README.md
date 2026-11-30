@@ -1,71 +1,61 @@
-# Hackathon 2026 — Help
+# Code"IT"On 2026 — Help
 
-Ask your questions here by raising an issue. **Read this FAQ first**
+Raise an issue here for any GitHub problem: invites, repo access, pushing or the self-check. **Please read this page and the [Participant Guide](https://github.com/ewfx/help/blob/main/PARTICIPANT_GUIDE.md) first**, and check the existing and pinned issues: your question may already be answered.
 
-## Before you ask: the 60-second checklist
-1. Did you **accept the org invite** email? Check spam. (Sent from GitHub, subject "You've been invited to join the ewfx organization".)
-2. Does `https://github.com/ewfx/hack26-<your-github-username>` load for you and show your repo?
-3. Did you already push the required `ACCESS_CHECK.md` commit during the access-check window? If write access is broken, that's the fastest way to confirm it.
-4. Are you using **your own GitHub account's credentials** to push (not an old cached token)? See "Push/write access" below.
+> **Team repos haven't been created yet.** If your team repo gives a 404 right now, that's expected. We'll announce when the repos are ready.
 
-If none of that resolves it, raise an issue with the template below.
+## Before you ask: quick checklist
+1. **Did you accept the org invite?** The email comes from GitHub (`noreply@github.com`), subject "@codeitonadmin has invited you to join the @ewfx organization". It goes to the email on your GitHub account, so check spam. You can also accept at https://github.com/orgs/ewfx/invitation while signed in. Invites expire after 7 days.
+2. **Has your team repo been announced?** Until then, a 404 is normal.
+3. **Once it's announced,** does `https://github.com/ewfx/codeiton26-<problem>-<team>` open for you (for example `codeiton26-uc03-t07`)? It also shows under your organisations on GitHub.
+4. **Are you pushing with the GitHub account you registered**, not an old cached login? See "Push / write access" below.
 
-## Repo access
+If that doesn't solve it, raise an issue (see the end of this page).
+
+## How access works
 
 | Step | What happens |
 |---|---|
-| Registration | You give us your GitHub **username** (not just email) |
-| Invite | You get an org invite email — accept it (read access to your own repo only) |
-| Repo creation | We create `ewfx/hack26-<your-username>` from the template and add you as a **collaborator with push access** directly — no team "request to join" step this year |
-| Access check window | Push a small commit (e.g. edit `ACCESS_CHECK.md`) so we can confirm write access *before* event day |
-| Event day | Build in your repo |
-| Code freeze | Your access is switched to **read-only** at the announced freeze time |
-| Demo grace window | You may still edit `artifacts/demo/DEMO.md` for 30 minutes after freeze to add your demo link — nothing else |
+| Registration | You gave us your GitHub **username** |
+| Invite | You accept the `ewfx` org invite. You can't see any repo yet |
+| Team repo | We create one private repo per team and add your team to it with **write** access. Members who accept the invite later are added on our next run |
+| Access check | Clone your team repo, add `ACCESS_CHECK.md` with your name, and push it, so we can catch problems early |
+| Fri 4 Dec | Your problem statement arrives as `USE_CASE.md`, with a `Data and FAQs` folder. Run `git pull` |
+| Sat 5 Dec, 4:00 PM | The build starts |
+| Sun 6 Dec, 6:00 AM | **Code freeze.** Every repo becomes read-only. **There's no grace period**, including for the demo link |
 
-### Push/write access
-"git push" returning 403, or no repo showing up under your account, is almost
-always one of:
-- **You haven't accepted the invite yet.** Check github.com/settings/organizations or the invite email again (including spam).
-- **Wrong GitHub account.** Make sure you're pushing with the same GitHub account whose username you registered with — check `git config user.name`/credential manager, or push over HTTPS with a fresh Personal Access Token if in doubt.
-- **You're trying to push after code freeze.** Access is read-only by design at that point — see the demo grace window above for the one exception.
+## Push / write access
+A 404 on your repo, or a 403 on `git push`, is almost always one of these:
+- **The repos haven't been created yet.** Wait for the announcement.
+- **You haven't accepted the invite.** Check https://github.com/settings/organizations or the invite email, including spam.
+- **The wrong GitHub account.** Push with the account you registered. On Windows, check Credential Manager for an old `github.com` entry. If in doubt, sign in again or use a fresh personal access token.
+- **It's after 6:00 AM on Sunday.** Repos are read-only from the freeze, by design.
 
-We cannot debug local git/IDE configuration issues for you individually
-during the event — a quick search usually resolves auth issues faster than
-waiting for a reply. We *can* fix org-side access problems (missing invite,
-wrong permission level, repo not created) — raise an issue for those.
+We can't debug local git or IDE set-ups individually during the event; a quick search is usually faster. We **can** fix anything on our side: a missing invite, a repo you can't see, the wrong permission. Raise an issue for those.
 
 ## Problem statements
-Problem statements and their prefixes are announced at kickoff (event day,
-hour 0) — see the org profile page and the announcement channel. Once
-announced, put your chosen prefix in `submission.yaml` at your repo root.
-**Repos are not renamed** — your repo name (`hack26-<username>`) stays fixed regardless of
-which problem statement you pick.
+- Problem statements are **assigned by the organisers**, one per team, and can't be swapped.
+- Your full problem statement arrives in your repo as `USE_CASE.md` on **Friday 4 December**, for every team at the same time.
+- Leave `submission.yaml` exactly as we filled it in.
 
-## Demo videos
-- Keep it to 2-3 minutes.
-- Prefer an **unlisted YouTube link** or a **Loom link**. Avoid Google Drive
-  links — reviewers have hit access/corporate-network issues with them in
-  the past.
-- Put the link in `artifacts/demo/DEMO.md`. You may add/edit this one file
-  for 30 minutes after code freeze.
+## Data and FAQs
+- On Friday, your repo also gets a `Data and FAQs` folder: sample data for your problem statement and answers to common questions.
+- Keep the provided data in that folder, and put your own code under `code/`.
+- **Never commit real personal or customer data, or any secrets**, anywhere in your repo. Use the provided or synthetic data only.
 
-## Sample data
-If a problem statement includes sample data, it will be linked from the
-problem-statement announcement. **Do not commit real personal data anywhere
-in your repo** — the evaluator specifically scans for it (see the submission
-checklist in your repo's README) and it will cost you points even if it's
-"just test data" from a real source. Use synthetic/generated data instead.
+## Demo video
+- 3–5 minutes, as an **unlisted YouTube** or **Loom** link. Avoid Google Drive links: reviewers often can't open them.
+- Put the link in `artifacts/demo/DEMO.md` and push it **before 6:00 AM**. A link that isn't in the repo at the freeze doesn't count.
 
-## Evaluation
-Submissions are scored by an automated, deterministic script — no GenAI/LLM
-judges your code. It checks things like artifact completeness, security,
-dependency vulnerabilities, PII handling, code structure, and whether your
-app actually builds and runs, alongside basic code-quality signals. The
-exact scoring thresholds aren't published, but the categories being scored
-are described in your repo's submission checklist. The top-ranked
-submissions from the auto-score are then judged live by a human panel at
-the finale.
+## Before you submit
+- Run the self-check: in your repo, **Actions → Submission self-check → Run workflow**. It builds, tests and starts your app the way we will, and tells you what's missing. Run it after big changes and once more around 4:00 AM.
+- Make sure your `Dockerfile` builds from a fresh clone, and that your tests pass without internet access.
 
 ## Still stuck?
-Raise an issue using the "Help request" template. Include your GitHub
-username and repo URL — we can't help without them.
+Raise an issue: **Issues → New issue**. Please include:
+- your team (for example `t07`) and your GitHub username;
+- what you were doing, and the exact error message or a screenshot.
+
+**Never paste passwords, tokens or API keys into an issue.** Issues are visible to all participants.
+
+On the night we aim to reply within 15 minutes. For travel, food, attendance or team changes, contact the recruitment team.

@@ -2,9 +2,9 @@
 
 **Saturday 5 December, 1:00 PM to Sunday 6 December, 1:00 PM · Wells Fargo, Carnation Building, Bangalore**
 
-**Contents:** [1. The basics](#1-the-basics) · [2. Before the event](#2-before-the-event) ·
-[3. Software to have](#3-software-to-have) · [4. Getting help](#4-getting-help) ·
-[5. What to submit](#5-what-to-submit) · [6. Event timeline](#6-event-timeline) ·
+**Contents:** [1.Code"IT"On at a Glance](#1-the-basics) · [2. Get Ready Before the Event](#2-before-the-event) ·
+[3. Set Up Your Laptop & Required Tools](#3-software-to-have) · [4. Need Help?](#4-getting-help) ·
+[5. Submission Requirements and Final Checklist](#5-what-to-submit) · [6. Event Schedule & Key Milestones](#6-event-timeline) ·
 [7. Frequently asked questions](#7-frequently-asked-questions)
 
 ## 1. Code"IT"On at a Glance

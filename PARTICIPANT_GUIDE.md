@@ -1,13 +1,13 @@
 # Code"IT"On – Participant Guide
 
-**Saturday 5 December, 4:00 PM to Sunday 6 December, 6:00 AM · Wells Fargo, Carnation Building, Bangalore**
+**Saturday 5 December, 1:00 PM to Sunday 6 December, 1:00 PM · Wells Fargo, Carnation Building, Bangalore**
 
 **Contents:** [1. The basics](#1-the-basics) · [2. Before the event](#2-before-the-event) ·
 [3. Software to have](#3-software-to-have) · [4. Getting help](#4-getting-help) ·
 [5. What to submit](#5-what-to-submit) · [6. Event timeline](#6-event-timeline) ·
 [7. Frequently asked questions](#7-frequently-asked-questions)
 
-## 1. The basics
+## 1. Code"IT"On at a Glance
 
 - Teams of 5, formed by the organisers. Each team gets one of 10 problem statements.
 - Each team works in its own private repository in the `ewfx` GitHub organisation, for example
@@ -19,25 +19,26 @@
   is on `main` at that moment is evaluated.
 - You can't switch problem statements or teams.
 
-## 2. Before the event
+## 2. Get Ready Before the Event
 
 - **GitHub account.** Use your own personal account, the one you gave us. A typo in the username means no access.
 - **Accept the invite.** An email from GitHub invites you to the `ewfx` organisation. It goes to the email on your
   GitHub account, not your work email, so check spam. You can also accept it at
   [github.com/orgs/ewfx/invitation](https://github.com/orgs/ewfx/invitation) while signed in. Invites expire after
   7 days.
-- **Check access.** Once you're added, clone your team repo, add a file called `ACCESS_CHECK.md` with your name in
+- **Check access.** Once you're added to the respective team repos on 4th Dec, clone your team repo, add a file called `ACCESS_CHECK.md` with your name in
   it, and push it, to confirm your access works. If you see "404" or "403", raise an issue in the help repo
   ([section 4](#4-getting-help)) straight away, not on the night.
 - **Install your tools** ([section 3](#3-software-to-have)) and make sure they run.
 - **Read** `USE_CASE.md`, the `Data and FAQs` folder and the repo `README.md` on Friday 4 December.
 
-## 3. Software to have
+## 3. Set Up Your Laptop & Required Tools
 
 You'll be working on your own laptop during Code"IT"On. All the tools below are free to use. Please install and
 check everything before the event, so you can spend your hackathon time building, not setting up.
+Please ensure to carry your laptop and the charger!
 
-### Mandatory
+### Required Tools
 
 | What | Details |
 |---|---|
@@ -51,7 +52,7 @@ check everything before the event, so you can spend your hackathon time building
 | AI coding agent | Install one of the free, open-source VS Code extensions: **Continue.dev** or **Cline**. Confirm it's active and connected to a model before the event |
 | Screen recording | For the demo video |
 
-### Optional
+### Optional Tools
 
 | What | When you need it |
 |---|---|
@@ -82,7 +83,7 @@ able to explain the code and the design to the jury. Never paste secrets, keys o
 If your solution itself calls an LLM, bring your own API key or use Ollama for free local inference. Keep keys in
 `.env`, never in the repo, and mock LLM calls in your tests.
 
-## 4. Getting help
+## 4. Need Help? Here’s Where to Go. 
 
 Technical problems with GitHub (invites, repo access, pushing, the self-check) go to the help repository:
 [github.com/ewfx/help](https://github.com/ewfx/help) → **Issues** → **New issue**. One issue per problem.
@@ -100,7 +101,7 @@ Technical problems with GitHub (invites, repo access, pushing, the self-check) g
 | Problem statement owner (shared on the day of the event) | What the problem statement means, what's in or out of scope, the business context. Ask through your mentor |
 | Recruitment team | Travel, food, attendance, team changes and anything else administrative |
 
-## 5. What to submit
+## 5. Submission Requirements and Final Checklist
 
 Your repo is your submission. Everything must be on `main` before 6:00 AM.
 
@@ -121,7 +122,7 @@ Your repo is your submission. Everything must be on `main` before 6:00 AM.
 - **Never commit** secrets, API keys or real personal or customer data. Use synthetic data only.
 - Delete the "Delete this file" placeholder READMEs and the template's checklist sections.
 
-## 6. Event timeline
+## 6. Event Schedule & Key Milestones
 
 | Day | Time | Activity | What you do |
 |---|---|---|---|
